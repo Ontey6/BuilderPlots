@@ -1,4 +1,4 @@
-package com.wargear.builderPlots.log;
+package com.wargear.builderPlots.api.ontey.log;
 
 import java.util.logging.Logger;
 

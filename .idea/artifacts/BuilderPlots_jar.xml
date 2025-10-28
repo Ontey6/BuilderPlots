@@ -1,6 +1,6 @@
 <component name="ArtifactManager">
   <artifact type="jar" name="BuilderPlots:jar">
-    <output-path>$USER_HOME$/Documents/Minecraft/Servers/SecondaryTestServer/plugins</output-path>
+    <output-path>$USER_HOME$/Documents/Minecraft/Servers/TestServer/plugins</output-path>
     <root id="archive" name="BuilderPlots.jar">
       <element id="module-output" name="BuilderPlots" />
     </root>

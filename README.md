@@ -1,4 +1,5 @@
 📘 Bau-System Konzept
+
 🔹 Grundidee
 
 Jeder Spieler kann mit dem Befehl /bau seinen eigenen Bau-Serverbereich betreten.
@@ -21,15 +22,15 @@ Teleportiert dich in deine Bauwelt.
 
 Falls du noch keine hast, wird sie automatisch erstellt (aus Vorlage bau).
 
-/bau addmember <NAME>
+/bau addmember \<name>
 
 Gibt einem anderen Spieler Zugriff auf deine Bauwelt.
 
-Der hinzugefügte Spieler darf mit /bau tp <DEINNAME> beitreten.
+Der hinzugefügte Spieler darf mit /bau tp \<dein name> beitreten.
 
-/bau tp <NAME>
+/bau tp \<name>
 
-Teleportiert dich in den Bau von <NAME>, falls du dort Mitglied bist.
+Teleportiert dich in den Bau von <name>, falls du dort Mitglied bist.
 
 🔹 Rechte & Schutz
 
