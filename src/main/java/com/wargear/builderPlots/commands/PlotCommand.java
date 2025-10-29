@@ -16,7 +16,7 @@ public class PlotCommand {
       Command cmd = new Command("builderplots", "plot");
       cmd.setDescription("Plot command");
       cmd.setUsage("/<command> [tp|add|remove] [player]");
-      cmd.setAliases("bau", "realm", "realm");
+      cmd.setAliases("bau", "realm", "rm");
       
       // /plot
       cmd.setSignature("|tp", (sender, label, args) -> {

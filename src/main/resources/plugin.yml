@@ -3,19 +3,3 @@ version: '1.2'
 main: com.wargear.builderPlots.Main
 api-version: '1.21'
 authors: [MLT, DerVarex, Ontey]
-website: https://github.com/DerVarex/BuilderPlots/
-
-commands:
-  # TODO soll laut Angaben "//schem save <name> <typ>" sein
-  #schemsave:
-  #  description: Speichert ein Schematic
-  #  usage: /schemsave <Typ>
-  #  permission: bau.schemsave
-
-permissions:
-  bau.use:
-    description: Erlaubt den Zugriff auf /bau
-    default: true
-  bau.schemsave:
-    description: Erlaubt das Speichern von Schematics
-    default: true
